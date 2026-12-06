@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "org.example.peertube-live",
+  "name": "PeerTube Live & Video Addon",
+  "description": "Community Remote Addon example connecting federated PeerTube instances via their official REST API.",
+  "maintainer": "community",
+  "updated_at": "2026-12-06T01:00:00Z",
+  "resolver": {
+    "type": "remote_addon",
+    "endpoint_base_url": "http://localhost:8787",
+    "requires_user_token": false
+  },
+  "providers": [
+    {
+      "slug": "peertube",
+      "name": "PeerTube",
+      "icon_url": "https://www.google.com/s2/favicons?domain=joinpeertube.org&sz=128",
+      "accent_color": "#F1680D",
+      "domains": [
+        "framatube.org",
+        "peertube.tv",
+        "tube.tchncs.de",
+        "tilvids.com"
+      ],
+      "url_hint": "https://framatube.org/w/<video_id>",
+      "watch_url_strategy": {
+        "type": "exact",
+        "version": 1
+      },
+      "capabilities": {
+        "url_match": true,
+        "channel_resolve": true,
+        "metadata": true,
+        "live_check": true,
+        "extract": true,
+        "playback": true,
+        "auth_config": false
+      },
+      "has_reliable_offline_signal": true,
+      "config_schema": {
+        "schema_version": 1,
+        "fields": []
+      },
+      "notes": "Paste a PeerTube watch (/w/... or /videos/watch/...) or channel (/c/.../videos) link."
+    }
+  ]
+}

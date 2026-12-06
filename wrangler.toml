@@ -1,0 +1,8 @@
+name = "tuner-extension-addon"
+main = "src/worker.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Optional: set ADDON_ACCESS_TOKEN securely via `npx wrangler secret put ADDON_ACCESS_TOKEN`
+PEERTUBE_ALLOWED_HOSTS = "framatube.org,peertube.tv,tube.tchncs.de,tilvids.com"
+OWNCAST_ALLOWED_HOSTS = "watch.owncast.online"

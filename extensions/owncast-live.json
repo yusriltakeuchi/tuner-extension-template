@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "org.example.owncast-live",
+  "name": "Owncast Live Addon",
+  "description": "Community Remote Addon connecting open-source Owncast live streaming servers via /api/status, /api/config, and /hls/stream.m3u8.",
+  "maintainer": "community",
+  "updated_at": "2026-12-06T08:40:00Z",
+  "resolver": {
+    "type": "remote_addon",
+    "endpoint_base_url": "http://localhost:8787",
+    "requires_user_token": false
+  },
+  "providers": [
+    {
+      "slug": "owncast",
+      "name": "Owncast",
+      "icon_url": "https://www.google.com/s2/favicons?domain=owncast.online&sz=128",
+      "accent_color": "#7871FF",
+      "domains": [
+        "watch.owncast.online"
+      ],
+      "url_hint": "https://watch.owncast.online",
+      "watch_url_strategy": {
+        "type": "exact",
+        "version": 1
+      },
+      "capabilities": {
+        "url_match": true,
+        "channel_resolve": true,
+        "metadata": true,
+        "live_check": true,
+        "extract": true,
+        "playback": true,
+        "auth_config": false
+      },
+      "has_reliable_offline_signal": true,
+      "config_schema": {
+        "schema_version": 1,
+        "fields": []
+      },
+      "notes": "Paste a public Owncast instance URL such as https://watch.owncast.online."
+    }
+  ]
+}

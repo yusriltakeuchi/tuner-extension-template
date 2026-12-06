@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Tuner Remote Addon stateless 3-endpoint architecture overview">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="360" rx="18" fill="url(#canvas)"/>
+  <rect x="1" y="1" width="958" height="358" rx="17" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <text x="36" y="38" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">TUNER REMOTE ADDON ARCHITECTURE · STATELESS HTTP JSON v1</text>
+  <rect x="36" y="50" width="888" height="2" rx="1" fill="url(#rule)"/>
+
+  <!-- Column 1: Tuner Client + Manifest -->
+  <rect x="36" y="76" width="248" height="248" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="52" y="92" width="122" height="22" rx="11" fill="#0F2942"/>
+  <text x="64" y="107" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">1. MANIFEST &amp; CLIENT</text>
+  <text x="52" y="140" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Tuner App + JSON</text>
+  <text x="52" y="160" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Users import a public manifest URL</text>
+
+  <rect x="52" y="178" width="216" height="44" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <text x="64" y="197" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">extensions/community-pack.json</text>
+  <text x="64" y="213" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">resolver.type: "remote_addon"</text>
+
+  <rect x="52" y="232" width="216" height="34" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <text x="64" y="253" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Per-user isolated DB (addon_id_slug)</text>
+
+  <rect x="52" y="276" width="216" height="34" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <text x="64" y="297" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Encrypted optional Bearer token</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M288 200H342" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M334 193L344 200L334 207" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="315" y="186" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">HTTPS</text>
+
+  <!-- Column 2: Stateless Remote Addon -->
+  <rect x="348" y="76" width="264" height="248" rx="14" fill="#111827" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="364" y="92" width="136" height="22" rx="11" fill="#0B2E26"/>
+  <text x="376" y="107" fill="#10B981" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">2. YOUR REMOTE ADDON</text>
+  <text x="364" y="140" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Hono + TypeScript</text>
+  <text x="364" y="160" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Node.js · Docker · Cloudflare Workers</text>
+
+  <rect x="364" y="178" width="232" height="38" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <text x="376" y="195" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">POST /resolve</text>
+  <text x="376" y="209" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="10.5">Canonicalize URL &amp; preview metadata</text>
+
+  <rect x="364" y="224" width="232" height="38" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <text x="376" y="241" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">POST /check</text>
+  <text x="376" y="255" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="10.5">Probe live vs offline &amp; artwork</text>
+
+  <rect x="364" y="270" width="232" height="38" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <text x="376" y="287" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">POST /streams</text>
+  <text x="376" y="301" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="10.5">Return direct .m3u8 / .mpd / .mp4 list</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M616 200H670" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M662 193L672 200L662 207" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="643" y="186" text-anchor="middle" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">FETCH</text>
+
+  <!-- Column 3: Multi-Provider Extractors -->
+  <rect x="676" y="76" width="248" height="248" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="692" y="92" width="144" height="22" rx="11" fill="#2A1F0D"/>
+  <text x="704" y="107" fill="#F59E0B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">3. PLATFORMS &amp; STREAMS</text>
+  <text x="692" y="140" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Any Public Source</text>
+  <text x="692" y="160" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Multi-provider TypeScript registry</text>
+
+  <rect x="692" y="178" width="216" height="42" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <circle cx="707" cy="199" r="5" fill="#F1680D"/>
+  <text x="720" y="196" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">PeerTube (REST JSON)</text>
+  <text x="720" y="211" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">/api/v1/videos · HLS/MP4</text>
+
+  <rect x="692" y="228" width="216" height="42" rx="8" fill="#0B1220" stroke="#1E293B"/>
+  <circle cx="707" cy="249" r="5" fill="#7871FF"/>
+  <text x="720" y="246" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">Owncast (API + .m3u8)</text>
+  <text x="720" y="261" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">/api/status · Master HLS parser</text>
+
+  <rect x="692" y="278" width="216" height="32" rx="8" fill="#0B1220" stroke="#334155" stroke-dasharray="4 3"/>
+  <text x="800" y="298" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">+ Add Your Platform in src/providers/</text>
+</svg>
