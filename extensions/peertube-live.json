@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.example.peertube-live",
   "name": "PeerTube Live & Video Addon",
+  "version": "1.1.0",
   "description": "Community Remote Addon example connecting federated PeerTube instances via their official REST API.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T01:00:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=joinpeertube.org&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-extension-template",
+  "tags": ["peertube", "federated", "open-source", "remote-addon"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:05:00Z",
   "resolver": {
     "type": "remote_addon",
     "endpoint_base_url": "http://localhost:8787",
@@ -23,6 +32,18 @@
         "tilvids.com"
       ],
       "url_hint": "https://framatube.org/w/<video_id>",
+      "url_examples": [
+        "https://framatube.org/w/1hMTGzVnaX57qcppwzSqJh",
+        "https://tube.tchncs.de/w/1hMTGzVnaX57qcppwzSqJh"
+      ],
+      "supported_types": ["live", "channel", "vod"],
+      "recommended_channels": [
+        {
+          "title": "KDE Plasma Demo Broadcast (Framatube)",
+          "url": "https://framatube.org/w/1hMTGzVnaX57qcppwzSqJh",
+          "category": "Technology"
+        }
+      ],
       "watch_url_strategy": {
         "type": "exact",
         "version": 1

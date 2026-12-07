@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.example.owncast-live",
   "name": "Owncast Live Addon",
+  "version": "1.1.0",
   "description": "Community Remote Addon connecting open-source Owncast live streaming servers via /api/status, /api/config, and /hls/stream.m3u8.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T08:40:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=owncast.online&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-extension-template",
+  "tags": ["owncast", "livestream", "open-source", "remote-addon"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:05:00Z",
   "resolver": {
     "type": "remote_addon",
     "endpoint_base_url": "http://localhost:8787",
@@ -20,6 +29,17 @@
         "watch.owncast.online"
       ],
       "url_hint": "https://watch.owncast.online",
+      "url_examples": [
+        "https://watch.owncast.online"
+      ],
+      "supported_types": ["live"],
+      "recommended_channels": [
+        {
+          "title": "Owncast TV (Official 24/7 Showcase)",
+          "url": "https://watch.owncast.online",
+          "category": "Open Source"
+        }
+      ],
       "watch_url_strategy": {
         "type": "exact",
         "version": 1

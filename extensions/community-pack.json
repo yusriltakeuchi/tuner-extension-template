@@ -2,9 +2,18 @@
   "schema_version": 1,
   "id": "org.example.community-video-pack",
   "name": "Open Video & Live Pack (PeerTube + Owncast)",
+  "version": "1.1.0",
   "description": "Multi-provider Remote Addon starter pack combining federated PeerTube instances and open-source Owncast live servers.",
   "maintainer": "community",
-  "updated_at": "2026-12-06T08:40:00Z",
+  "icon_url": "https://www.google.com/s2/favicons?domain=joinpeertube.org&sz=128",
+  "homepage_url": "https://github.com/yusriltakeuchi/tuner-extension-template",
+  "tags": ["peertube", "owncast", "open-source", "remote-addon"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
+  "refresh_interval_hours": 24,
+  "updated_at": "2026-12-07T08:05:00Z",
   "resolver": {
     "type": "remote_addon",
     "endpoint_base_url": "http://localhost:8787",
@@ -23,6 +32,18 @@
         "tilvids.com"
       ],
       "url_hint": "https://framatube.org/w/<video_id>",
+      "url_examples": [
+        "https://framatube.org/w/1hMTGzVnaX57qcppwzSqJh",
+        "https://tube.tchncs.de/w/1hMTGzVnaX57qcppwzSqJh"
+      ],
+      "supported_types": ["live", "channel", "vod"],
+      "recommended_channels": [
+        {
+          "title": "KDE Plasma Demo Broadcast (Framatube)",
+          "url": "https://framatube.org/w/1hMTGzVnaX57qcppwzSqJh",
+          "category": "Technology"
+        }
+      ],
       "watch_url_strategy": {
         "type": "exact",
         "version": 1
@@ -52,6 +73,17 @@
         "watch.owncast.online"
       ],
       "url_hint": "https://watch.owncast.online",
+      "url_examples": [
+        "https://watch.owncast.online"
+      ],
+      "supported_types": ["live"],
+      "recommended_channels": [
+        {
+          "title": "Owncast TV (Official 24/7 Showcase)",
+          "url": "https://watch.owncast.online",
+          "category": "Open Source"
+        }
+      ],
       "watch_url_strategy": {
         "type": "exact",
         "version": 1

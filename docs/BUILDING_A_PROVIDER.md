@@ -152,8 +152,15 @@ Create `extensions/exampletv.json`:
   "schema_version": 1,
   "id": "org.yourhandle.exampletv",
   "name": "ExampleTV Live Addon",
+  "version": "1.1.0",
   "description": "Adds ExampleTV channel resolution and live HLS playback.",
   "maintainer": "yourhandle",
+  "icon_url": "https://www.google.com/s2/favicons?domain=example.tv&sz=128",
+  "tags": ["live", "exampletv"],
+  "behavior_hints": {
+    "adult": false,
+    "configuration_required": false
+  },
   "resolver": {
     "type": "remote_addon",
     "endpoint_base_url": "https://your-addon.example.com",
