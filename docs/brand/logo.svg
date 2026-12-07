@@ -1,23 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Tuner Extension Template logo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#1E293B"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#10B981"/>
-    </linearGradient>
-  </defs>
-  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)"/>
-  <rect x="9.5" y="9.5" width="109" height="109" rx="24.5" fill="none" stroke="#334155" stroke-width="1.5"/>
-  <!-- Outer live signal arcs -->
-  <path d="M32 82A38 38 0 0 1 32 46" fill="none" stroke="#38BDF8" stroke-width="5.5" stroke-linecap="round"/>
-  <path d="M96 46A38 38 0 0 1 96 82" fill="none" stroke="#10B981" stroke-width="5.5" stroke-linecap="round"/>
-  <!-- Modular hexagon frame -->
-  <path d="M64 28L90 43V73L64 88L38 73V43L64 28Z" fill="none" stroke="url(#accent)" stroke-width="4.5" stroke-linejoin="round"/>
-  <!-- Center play beacon -->
-  <path d="M57 49L76 58L57 67V49Z" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="2" stroke-linejoin="round"/>
-  <!-- Addon connector pin -->
-  <path d="M64 88V102M54 96H74" fill="none" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#0C0E0C" stroke="#242822" stroke-width="2"/>
+  <path d="M 99 64 A 35 35 0 1 1 64 29" fill="none" stroke="#E3E3DF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 91 37 L 80 48" fill="none" stroke="#A3E635" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="9.5" fill="#CCFF80"/>
 </svg>
